@@ -241,7 +241,7 @@ function AboutSection() {
 
         <div className="max-w-xl mx-auto text-center space-y-6">
           <p className="font-sans font-normal text-base text-[#444444] leading-[1.95]">
-            오래된 골목 한편에 자리한 작은 살롱입니다.
+            오롯이 나에게 집중할 수 있는 편안한 살롱입니다.
           </p>
           <p className="font-sans font-normal text-base text-[#444444] leading-[1.95]">
             화려함보다 정성을 중요하게 생각합니다.
