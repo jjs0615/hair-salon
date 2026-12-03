@@ -1,5 +1,5 @@
 import Image from "next/image";
-import storefront from "../public/storefront.webp";
+import salonSign from "../public/salon-sign.webp";
 import neighborhoodMap from "../public/onsu-map.webp";
 
 const SALON_NAME = "묭실헤어";
@@ -182,21 +182,14 @@ function HeroSection() {
             </a>
           </div>
         </div>
-        <figure className="storefront">
-          <div className="storefront-image">
-            <Image
-              src={storefront}
-              alt="묭실 간판과 붉은 차양이 있는 매장 입구"
-              fill
-              sizes="(max-width: 700px) calc(100vw - 40px), (max-width: 1240px) 46vw, 574px"
-              loading="eager"
-              fetchPriority="high"
-            />
-          </div>
-          <figcaption className="storefront-caption">
-            <span className="caption-dot" aria-hidden="true" />
-            경인로변 1층 매장
-          </figcaption>
+        <figure className="salon-sign">
+          <Image
+            src={salonSign}
+            alt="하늘색 바탕에 검은 손글씨로 묭실과 HAIR가 쓰인 간판"
+            sizes="(max-width: 700px) calc(100vw - 40px), (max-width: 1240px) 51vw, 633px"
+            loading="eager"
+            fetchPriority="high"
+          />
         </figure>
       </div>
 

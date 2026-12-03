@@ -2,20 +2,24 @@ import type { Metadata } from "next";
 import localFont from "next/font/local";
 import "./globals.css";
 
-// The Bagel Fat One subset includes a composed 묭 glyph for the salon name.
-const displayFont = localFont({
-  src: "./fonts/myongsil-display.woff2",
-  variable: "--font-display",
+// The Gaegu wordmark uses outlines drawn from the photographed sign.
+const handwriting = localFont({
+  src: [
+    { path: "./fonts/sign-handwriting-regular.woff2", weight: "400" },
+    { path: "./fonts/sign-handwriting-bold.woff2", weight: "700" },
+  ],
+  variable: "--font-handwriting",
   display: "swap",
   adjustFontFallback: false,
 });
 
-const bodyFont = localFont({
+const fallback = localFont({
   src: "./fonts/noto-sans-kr.woff2",
-  variable: "--font-body",
+  variable: "--font-fallback",
   weight: "400 800",
   display: "swap",
   adjustFontFallback: false,
+  preload: false,
 });
 
 export const metadata: Metadata = {
@@ -30,7 +34,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="ko" className={`${displayFont.variable} ${bodyFont.variable}`}>
+    <html lang="ko" className={`${handwriting.variable} ${fallback.variable}`}>
       <body id="top">{children}</body>
     </html>
   );
