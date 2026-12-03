@@ -222,10 +222,13 @@ function AboutSection() {
     <section id="about" className="container about" aria-labelledby="about-title">
       <div className="about-card">
         <h2 className="section-title" id="about-title">나에게 집중하는 시간</h2>
-        <p>
-          오롯이 나에게 집중할 수 있는 편안한 살롱입니다.
-          혼자 운영하는 1인 미용실로, 방문 전 전화로 시간을 맞춰주세요.
-        </p>
+        <div>
+          <p>
+            오롯이 나에게 집중할 수 있는 편안한 1인 살롱입니다.
+            모발 상태와 평소 손질 습관을 살피고, 일상에서도 관리하기 편한 스타일을 제안합니다.
+          </p>
+          <p className="about-booking">방문 전 전화로 시간을 맞춰주시면 감사하겠습니다.</p>
+        </div>
       </div>
     </section>
   );

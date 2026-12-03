@@ -10,7 +10,7 @@
   --sign-ink: #203249;
   --line: #ead8d7;
   --gutter: clamp(20px, 4vw, 42px);
-  --site-font: var(--font-handwriting), var(--font-fallback), "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+  --site-font: var(--font-yeonji), Arial, var(--font-fallback), "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
 }
 
 html {
@@ -84,7 +84,6 @@ a {
   color: var(--sign-ink);
   font-size: 38px;
   font-weight: 700;
-  letter-spacing: -.04em;
   line-height: 1.1;
   white-space: nowrap;
 }
@@ -211,7 +210,6 @@ a {
   color: var(--sign-ink);
   font-size: clamp(56px, 8.1vw, 113px);
   font-weight: 700;
-  letter-spacing: -.05em;
   line-height: 1.13;
   white-space: nowrap;
 }
@@ -239,14 +237,14 @@ a {
 .hero-tagline {
   font-size: clamp(27px, 2.65vw, 38px);
   font-weight: 700;
-  letter-spacing: -.04em;
+  letter-spacing: -.02em;
   line-height: 1.35;
 }
 
 .hero-description {
   margin-top: 13px;
   color: var(--muted);
-  font-size: clamp(18px, 1.65vw, 21px);
+  font-size: clamp(19px, 1.65vw, 22px);
   line-height: 1.5;
 }
 
@@ -365,7 +363,7 @@ a.quick-item:focus-visible {
   color: var(--sign-ink);
   font-size: clamp(36px, 5.25vw, 64px);
   font-weight: 700;
-  letter-spacing: -.045em;
+  letter-spacing: -.015em;
   line-height: 1.12;
 }
 
@@ -378,6 +376,15 @@ a.quick-item:focus-visible {
   color: var(--muted);
   font-size: 20px;
   line-height: 1.55;
+}
+
+.about p {
+  font-size: 22px;
+}
+
+.about .about-booking {
+  margin-top: .6em;
+  color: var(--ink);
 }
 
 .section-description {
@@ -820,9 +827,12 @@ a.quick-item:focus-visible {
     border-radius: 22px;
   }
 
-  .about p,
   .section-description {
     font-size: 18px;
+  }
+
+  .about p {
+    font-size: 20px;
   }
 
   .section-description {

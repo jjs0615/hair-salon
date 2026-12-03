@@ -2,13 +2,10 @@ import type { Metadata } from "next";
 import localFont from "next/font/local";
 import "./globals.css";
 
-// The Gaegu wordmark uses outlines drawn from the photographed sign.
-const handwriting = localFont({
-  src: [
-    { path: "./fonts/sign-handwriting-regular.woff2", weight: "400" },
-    { path: "./fonts/sign-handwriting-bold.woff2", weight: "700" },
-  ],
-  variable: "--font-handwriting",
+const yeonji = localFont({
+  src: "./fonts/nanum-yeonji.woff2",
+  weight: "400",
+  variable: "--font-yeonji",
   display: "swap",
   adjustFontFallback: false,
 });
@@ -34,7 +31,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="ko" className={`${handwriting.variable} ${fallback.variable}`}>
+    <html lang="ko" className={`${yeonji.variable} ${fallback.variable}`}>
       <body id="top">{children}</body>
     </html>
   );
