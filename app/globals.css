@@ -259,10 +259,10 @@ a {
 .salon-sign {
   margin: 0 8px 8px 0;
   padding: 8px;
-  border: 1px solid #d9e2f0;
+  border: 1px solid #e9e3dc;
   border-radius: 25px;
   background: white;
-  box-shadow: 8px 8px #e2eaf7;
+  box-shadow: 8px 8px #ece6df;
 }
 
 .salon-sign img {
@@ -270,7 +270,7 @@ a {
   width: 100%;
   height: auto;
   border-radius: 17px;
-  background: #d4e0ee;
+  background: white;
 }
 
 .quick-info {
@@ -791,7 +791,7 @@ a.quick-item:focus-visible {
     margin: 0 6px 6px 0;
     padding: 6px;
     border-radius: 20px;
-    box-shadow: 6px 6px #e2eaf7;
+    box-shadow: 6px 6px #ece6df;
   }
 
   .salon-sign img {

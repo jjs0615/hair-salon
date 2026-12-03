@@ -185,7 +185,7 @@ function HeroSection() {
         <figure className="salon-sign">
           <Image
             src={salonSign}
-            alt="하늘색 바탕에 검은 손글씨로 묭실과 HAIR가 쓰인 간판"
+            alt="흰색 바탕에 검은 손글씨로 묭실 두 글자가 붙은 간판"
             sizes="(max-width: 700px) calc(100vw - 40px), (max-width: 1240px) 51vw, 633px"
             loading="eager"
             fetchPriority="high"
