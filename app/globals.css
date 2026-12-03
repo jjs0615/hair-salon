@@ -4,7 +4,7 @@
   --paper: #fffaf3;
   --card: #fffcf8;
   --ink: #32232b;
-  --muted: #695761;
+  --muted: #51434b;
   --berry: #a6284c;
   --berry-dark: #821c3b;
   --sign-ink: #203249;
@@ -24,9 +24,10 @@ body {
   color: var(--ink);
   font-family: var(--site-font);
   font-size: 19px;
+  font-weight: 700;
+  font-synthesis: weight;
   line-height: 1.6;
   word-break: keep-all;
-  -webkit-font-smoothing: antialiased;
 }
 
 a {
@@ -105,7 +106,7 @@ a {
   display: flex;
   gap: clamp(16px, 3.6vw, 48px);
   align-items: center;
-  font-size: 18px;
+  font-size: 19px;
   font-weight: 700;
 }
 
@@ -127,7 +128,7 @@ a {
   padding: 11px 22px;
   border: 1px solid transparent;
   border-radius: 999px;
-  font-size: 18px;
+  font-size: 20px;
   font-weight: 700;
   line-height: 1.35;
   white-space: nowrap;
@@ -167,7 +168,7 @@ a {
   padding: 8px 16px;
   border-color: var(--line);
   color: var(--berry-dark);
-  font-size: 17px;
+  font-size: 18px;
 }
 
 .hero {
@@ -244,7 +245,7 @@ a {
 .hero-description {
   margin-top: 13px;
   color: var(--muted);
-  font-size: clamp(19px, 1.65vw, 22px);
+  font-size: clamp(20px, 1.75vw, 23px);
   line-height: 1.5;
 }
 
@@ -341,7 +342,7 @@ a.quick-item:focus-visible {
 .quick-item > span:last-child > span {
   margin-top: 1px;
   color: var(--muted);
-  font-size: 16px;
+  font-size: 17px;
 }
 
 .about {
@@ -443,7 +444,7 @@ a.quick-item:focus-visible {
 
 .menu-duration {
   color: var(--muted);
-  font-size: 16px;
+  font-size: 18px;
 }
 
 .menu-chevron {
@@ -481,7 +482,7 @@ a.quick-item:focus-visible {
 
 .price-item {
   padding-block: 10px;
-  font-size: 19px;
+  font-size: 21px;
 }
 
 .price-item + .price-item {
@@ -515,13 +516,13 @@ a.quick-item:focus-visible {
   padding-inline-start: 12px;
   border-inline-start: 2px solid #f0d9dd;
   color: var(--muted);
-  font-size: 17px;
+  font-size: 19px;
 }
 
 .menu-note {
   margin: 0;
   color: var(--muted);
-  font-size: 16px;
+  font-size: 18px;
   line-height: 1.65;
 }
 
@@ -547,7 +548,7 @@ a.quick-item:focus-visible {
   align-items: center;
   margin-top: 7px;
   color: var(--muted);
-  font-size: 17px;
+  font-size: 19px;
 }
 
 .station-line {
@@ -581,7 +582,7 @@ a.quick-item:focus-visible {
   margin-top: 25px;
   padding-top: 17px;
   border-top: 1px solid var(--line);
-  font-size: 17px;
+  font-size: 19px;
 }
 
 .visit-info > div {
@@ -611,7 +612,7 @@ a.quick-item:focus-visible {
 .visit-note {
   margin-top: 12px;
   color: var(--muted);
-  font-size: 16px;
+  font-size: 18px;
 }
 
 .contact-copy > .button {
@@ -650,7 +651,7 @@ a.quick-item:focus-visible {
   padding: 10px 17px;
   border-top: 1px solid var(--line);
   color: var(--berry-dark);
-  font-size: 18px;
+  font-size: 19px;
   font-weight: 700;
 }
 
@@ -742,7 +743,7 @@ a.quick-item:focus-visible {
 
   .site-nav {
     gap: clamp(13px, 4vw, 24px);
-    font-size: 16px;
+    font-size: 18px;
   }
 
   .header-booking {
@@ -811,11 +812,11 @@ a.quick-item:focus-visible {
   }
 
   .quick-item strong {
-    font-size: 17px;
+    font-size: 18px;
   }
 
   .quick-item > span:last-child > span {
-    font-size: 15px;
+    font-size: 16px;
   }
 
   .quick-icon {
